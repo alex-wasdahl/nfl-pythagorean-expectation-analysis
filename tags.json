@@ -1,0 +1,10 @@
+{
+  "tags": [
+    "NFL",
+    "Pythagorean Expectation",
+    "Sports Analytics",
+    "Data Visualization",
+    "Predictive Modeling"
+  ],
+  "idea": "1. Analyse how many wins teams should\u2019ve had given their performances over the season and compare them to their actual wins achieved. use this expected wins calculation to try to model team win totals. \n2. Pythagorean expectation is a sports analytics formula devised by Bill James to estimate the percentage of games a baseball team ''should'' have won based on the number of runs they scored and allowed. \n3. Comparing a team\u2019s actual and Pythagorean winning percentage can be used to make predictions and evaluate which teams are over-performing and under-performing. The name comes from the formula\u2019s resemblance to the Pythagorean theorem.\n4. Use the NFL team and betting data provided to figure out how well the Pythagorean expectation applies to the NFL in terms of a) Adjusted R^2 of TotalWins ~ ExpectedWins, both cumulative and by year b) Wins above or below expected for all team seasons, visualized as a distribution c) Using the previous year's Pythagorean Expectation win factor to predict wins for the current season. For NFL data, the formula is used with an exponent of 2.37 and gives a projected winning percentage. That winning percentage is then multiplied by 17 (for the number of games played in an NFL season from 2021), to give a projected number of wins. This projected number given by the equation is referred to as Pythagorean wins."
+}
